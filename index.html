@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Quản lý công việc nhóm</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner lỗi lưu trữ (ẩn mặc định) -->
+  <div id="storage-banner" class="storage-banner" hidden>Không thể lưu dữ liệu.</div>
+
+  <header class="app-header">
+    <h1 class="app-title" data-i18n="appTitle">TaskFlow</h1>
+    <div class="app-controls">
+      <button id="btn-add" type="button" class="btn btn-primary" data-i18n="addTask">Thêm công việc</button>
+      <input
+        id="search-input"
+        type="search"
+        class="search-input"
+        placeholder="Tìm theo tiêu đề hoặc người phụ trách…"
+        data-i18n-placeholder="searchPlaceholder"
+        aria-label="Tìm kiếm"
+      />
+      <select id="filter-priority" class="filter-select" aria-label="Lọc theo mức độ ưu tiên">
+        <option value="Tất cả" selected data-i18n="allPriorities">Tất cả</option>
+        <option value="Thấp" data-i18n="priorityLow">Thấp</option>
+        <option value="Trung bình" data-i18n="priorityMedium">Trung bình</option>
+        <option value="Cao" data-i18n="priorityHigh">Cao</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Thanh thống kê -->
+  <section class="stats-bar" id="stats" aria-label="Thống kê">
+    <div class="stats-summary">
+      <span data-i18n="donePercent">Hoàn thành</span>
+      <span id="stats-percent" class="stats-percent">0%</span>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+      <div id="progress-bar" class="progress-fill" style="width: 0%"></div>
+    </div>
+  </section>
+
+  <!-- Bảng 3 cột -->
+  <main id="board" class="board">
+    <section class="column" id="column-todo" data-status="todo">
+      <header class="column-header">
+        <h2 data-i18n="columnTodo">Cần làm</h2>
+        <span class="badge badge-count" id="count-todo">0</span>
+      </header>
+      <div class="cards" id="cards-todo"></div>
+    </section>
+
+    <section class="column" id="column-doing" data-status="doing">
+      <header class="column-header">
+        <h2 data-i18n="columnDoing">Đang làm</h2>
+        <span class="badge badge-count" id="count-doing">0</span>
+      </header>
+      <div class="cards" id="cards-doing"></div>
+    </section>
+
+    <section class="column" id="column-done" data-status="done">
+      <header class="column-header">
+        <h2 data-i18n="columnDone">Hoàn thành</h2>
+        <span class="badge badge-count" id="count-done">0</span>
+      </header>
+      <div class="cards" id="cards-done"></div>
+    </section>
+  </main>
+
+  <!-- Modal tạo/sửa công việc -->
+  <dialog id="task-modal" class="modal" aria-labelledby="modal-title">
+    <form id="task-form" method="dialog" novalidate>
+      <header class="modal-header">
+        <h2 id="modal-title" data-i18n="modalCreateTitle">Thêm công việc</h2>
+        <button type="button" id="btn-close-modal" class="btn btn-icon" aria-label="Đóng" data-i18n-aria="close">✕</button>
+      </header>
+
+      <p id="modal-error" class="modal-error" hidden role="alert"></p>
+
+      <div class="form-field">
+        <label for="field-title" data-i18n="labelTitle">Tiêu đề</label>
+        <input id="field-title" name="title" type="text" required />
+      </div>
+
+      <div class="form-field">
+        <label for="field-description" data-i18n="labelDescription">Mô tả</label>
+        <textarea id="field-description" name="description" rows="3"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label for="field-assignee" data-i18n="labelAssignee">Người phụ trách</label>
+        <input id="field-assignee" name="assignee" type="text" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="field-priority" data-i18n="labelPriority">Mức độ ưu tiên</label>
+          <select id="field-priority" name="priority">
+            <option value="Thấp" data-i18n="priorityLow">Thấp</option>
+            <option value="Trung bình" selected data-i18n="priorityMedium">Trung bình</option>
+            <option value="Cao" data-i18n="priorityHigh">Cao</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="field-dueDate" data-i18n="labelDueDate">Hạn chót</label>
+          <input id="field-dueDate" name="dueDate" type="date" />
+        </div>
+      </div>
+
+      <footer class="modal-footer">
+        <button type="button" id="btn-cancel" class="btn" data-i18n="cancel">Huỷ</button>
+        <button type="submit" id="btn-confirm" class="btn btn-primary" data-i18n="confirm">Xác nhận</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

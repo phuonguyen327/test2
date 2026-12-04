@@ -1,0 +1,286 @@
+{
+  "pbtResults": {
+    "3.2 Property test cho store (Properties 1, 8, 9, 10)": {
+      "status": "passed",
+      "lastRunTimestamp": 1796190987714
+    }
+  },
+  "executionHistory": {
+    "1. Khởi tạo cấu trúc dự án và khung trang": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190517758
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190530576
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190629512
+      }
+    ],
+    "2.1 Triển khai `validate.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519014
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190633480
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190736308
+      }
+    ],
+    "2.3 Triển khai `filter.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519110
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190633532
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190736390
+      }
+    ],
+    "2.5 Triển khai `stats.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519178
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190633592
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190736440
+      }
+    ],
+    "3.1 Triển khai `store.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519248
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190741205
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190869052
+      }
+    ],
+    "3.2 Property test cho store (Properties 1, 8, 9, 10)": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519306
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190873599
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191027920
+      }
+    ],
+    "4. Checkpoint - Tầng logic hoàn tất": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519362
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191031402
+      }
+    ],
+    "5.1 Triển khai `ui.js` — bảng `STRINGS` và render board": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519418
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191183816
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191377313
+      }
+    ],
+    "5.2 Triển khai modal CRUD trong `ui.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519485
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191381393
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191689446
+      }
+    ],
+    "5.3 Triển khai nút chuyển trạng thái theo vị trí thẻ": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519563
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191694256
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391199941
+      }
+    ],
+    "5.4 Triển khai drag-and-drop": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519601
+      },
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191694343
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391130457
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391200017
+      }
+    ],
+    "5.5 Triển khai tìm kiếm + lọc real-time": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519646
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391203021
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391290987
+      }
+    ],
+    "6.1 Triển khai `app.js`": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519693
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391294126
+      },
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391671647
+      },
+      {
+        "executionId": "dfe567ab-9860-4695-8a35-e7b9d1f5159c",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796393173374
+      },
+      {
+        "executionId": "dfe567ab-9860-4695-8a35-e7b9d1f5159c",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796393377834
+      },
+      {
+        "executionId": "d8ae5331-8176-4fd1-b525-b289d73b6a03",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796393560744
+      },
+      {
+        "executionId": "d8ae5331-8176-4fd1-b525-b289d73b6a03",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796393783378
+      }
+    ],
+    "6.2 Viết integration test UI": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519749
+      }
+    ],
+    "7. Final checkpoint - Đảm bảo mọi test pass": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190519795
+      }
+    ],
+    "2. Tầng pure: validate, filter, stats": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796190736491
+      }
+    ],
+    "3. Tầng store: state + persistence": [
+      {
+        "executionId": "249a9252-e437-4a5b-adc3-d97bccba3ff8",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796191027976
+      }
+    ],
+    "5. Tầng UI: render, modal, chuyển trạng thái": [
+      {
+        "executionId": "628c2942-47ec-4bf6-8434-45450a5ac4b1",
+        "chatSessionId": "sess_f6a851b6-9c17-4c42-a9f2-00123c8d5694",
+        "timestamp": 1796391291031
+      }
+    ]
+  }
+}
